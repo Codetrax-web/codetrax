@@ -1005,8 +1005,8 @@ contacto: `
                 </div>
             </div>
         </div>
-        <!-- Formulario de contacto. Crea un form gratis en formspree.io y pega tu ID en TU_ID_FORMSPREE -->
-        <form class="contact-form" action="https://formspree.io/f/xeewykke" method="POST">
+        <!-- Formulario de contacto (Formspree) -->
+        <form class="contact-form" action="https://formspree.io/f/xpprwpoy" method="POST">
             <!-- Después de enviar, Formspree regresa aquí y se muestra la confirmación (ruta #/contacto/enviado) -->
             <input type="hidden" name="_next" value="https://codetrax-web.github.io/codetrax/#/contacto/enviado">
             <h2>Cuéntanos tu proyecto</h2>
